@@ -81,7 +81,7 @@ class DependencyUpgradeSmokeTest {
         Class<?> driverClass = assertDoesNotLoadFailure("com.mysql.cj.jdbc.Driver");
         Driver driver = assertInstanceOfDriver(driverClass);
         assertTrue(driver.acceptsURL(
-                        "jdbc:mysql://127.0.0.1:3306/itxinfei-eldercare-auth?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai"),
+                        "127.0.0.1:3306itxinfei_eldercare_auth?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai"),
                 "新驱动不受理 application.yml 里的数据源 URL 形态");
 
         // Connector/J 8.0.x 自带 com.mysql.jdbc.Driver 兼容壳类（会打 deprecation 告警），

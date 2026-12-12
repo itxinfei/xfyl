@@ -28,7 +28,7 @@ spring:
     druid:
       driver-class-name: com.mysql.cj.jdbc.Driver
       # 修改点：主机/库名可按需调整；密码通过环境变量注入，禁止硬编码
-      url: jdbc:mysql://${MYSQL_HOST:192.168.20.88}:${MYSQL_PORT:3306}/itxinfei-eldercare-auth?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai
+      url: ${MYSQL_HOST:192.168.20.88}:${MYSQL_PORT:3306}itxinfei_eldercare_auth?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai
       # 业务账号口径 xf/123456（手册 §3）
       username: ${MYSQL_USERNAME:xf}
       password: ${MYSQL_PASSWORD:123456}
