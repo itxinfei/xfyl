@@ -5,7 +5,7 @@
   var d = JSON.parse(raw.textContent);
   var root = document.getElementById('app');
   // 品牌色取值真源：各站 DESIGN.md §2。未注入时回落官网品牌红，不再用旧蓝 #2F80ED。
-  // brandOn 是品牌底上的文字色：亮色品牌（xfwm 金、xfdj 翠绿）必须传深字，否则白字对比度不达 AA。
+  // brandOn 是品牌底上的文字色：亮色品牌（心飞外卖金、心飞到家翠绿）必须传深字，否则白字对比度不达 AA。
   var brand = d.brand || '#CC0029';
   document.documentElement.style.setProperty('--brand', brand);
   if (d.brandOn) document.documentElement.style.setProperty('--brand-on', d.brandOn);

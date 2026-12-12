@@ -8,7 +8,7 @@
 :root{
   --brand:#CC0029;
   --brand-hover:color-mix(in srgb,var(--brand) 84%,#000);
-  /* 品牌底上的文字色：深色品牌用白字；亮色品牌（xfwm 金 #FFC200、xfdj 翠绿 #27C475）
+  /* 品牌底上的文字色：深色品牌用白字；亮色品牌（心飞外卖金 #FFC200、心飞到家翠绿 #27C475）
      必须用深字，否则对比度不达 AA —— 两站 DESIGN.md 均已明确此约束 */
   --brand-on:#fff;
   --brand-tint:color-mix(in srgb,var(--brand) 9%,#fff);
