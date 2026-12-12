@@ -32,7 +32,6 @@
              字节码目标从 17 提到 25，repackage 与运行期组件扫描不再受 ASM 版本限制 -->
         <java.version>25</java.version>
         <retirement.version>1.0.1</retirement.version>
-        <spring-boot.version>4.0.10</spring-boot.version>
         <lombok.version>1.18.48</lombok.version>
         <!-- Hutool 5.8.48：6.x 尚无 GA（Maven Central 实测最高 5.8.48），项目未用其 servlet 工具，Boot4 下兼容 -->
         <hutool.version>5.8.48</hutool.version>
@@ -324,11 +323,10 @@
                 </configuration>
             </plugin>
 
-            <!--springboot的打包插件（版本跟随 spring-boot.version，避免与依赖管理脱节）-->
+            <!--springboot 的打包插件（版本由继承的 parent 管理，不显式声明）-->
             <plugin>
                 <groupId>org.springframework.boot</groupId>
                 <artifactId>spring-boot-maven-plugin</artifactId>
-                <version>${spring-boot.version}</version>
             </plugin>
 
             <!-- maven-surefire-plugin 测试包 -->
